@@ -57,19 +57,8 @@ button:focus-visible, a:focus-visible { outline: 3px solid #7a9c24; outline-offs
 .meta-icon { font-size: 18px; line-height: 10px; }
 .hero-meta a span { font-size: 13px; }
 
-.hero-art { position: relative; width: min(100%, 390px); aspect-ratio: .89; justify-self: end; overflow: hidden; border-radius: 47% 47% 4px 4px; background: #d4ef6c; }
-.hero-art::before { position: absolute; top: -13%; left: -31%; width: 120%; height: 100%; border: 1px solid #536a2a3a; border-radius: 50%; content: ''; transform: rotate(28deg); }
-.hero-art::after { position: absolute; right: -25%; bottom: -31%; width: 110%; height: 92%; border: 1px solid #536a2a47; border-radius: 50%; content: ''; transform: rotate(-31deg); }
-.art-orbit { position: absolute; z-index: 1; border: 1px solid #536a2a65; border-radius: 50%; }
-.orbit-one { top: 16%; left: -13%; width: 125%; height: 39%; transform: rotate(53deg); }
-.orbit-two { top: 29%; left: -20%; width: 141%; height: 36%; transform: rotate(-42deg); }
-.art-sun { position: absolute; top: 19%; right: 15%; width: 86px; height: 86px; border: 1px solid #20231f; border-radius: 50%; background: #f5a67b; }
-.art-scribble { position: absolute; z-index: 2; top: 34%; left: 13%; color: #364423; font-size: 40px; }
-.art-stamp { position: absolute; z-index: 3; top: 49%; right: 11%; display: flex; width: 110px; height: 110px; align-items: center; justify-content: center; flex-direction: column; border: 1px solid var(--ink); border-radius: 50%; background: #f7f7f2; text-align: center; transform: rotate(12deg); }
-.art-stamp > span:first-child { font-family: var(--mono); font-size: 9px; line-height: 1.4; letter-spacing: .11em; }
-.stamp-star { margin-top: 2px; font-size: 15px; }
-.art-caption { position: absolute; z-index: 3; right: 10%; bottom: 10%; left: 10%; display: flex; justify-content: space-between; border-top: 1px solid #20231f83; padding-top: 10px; font-family: var(--mono); font-size: 8px; letter-spacing: .16em; }
-.art-initials { position: absolute; right: 9%; bottom: 20%; color: #20231f12; font-family: var(--display); font-size: clamp(86px, 11vw, 145px); font-weight: 800; letter-spacing: -.1em; }
+.hero-photo { width: min(100%, 390px); aspect-ratio: 1; justify-self: end; overflow: hidden; border-radius: 12px; background: #e7e8e1; }
+.hero-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .hero-bottom-note { position: absolute; right: 0; bottom: 27px; left: 0; display: flex; justify-content: space-between; color: #90928b; font-family: var(--mono); font-size: 9px; letter-spacing: .13em; }
 .hero-bottom-note span:last-child { color: var(--ink); font-size: 16px; }
 
@@ -181,14 +170,10 @@ button:focus-visible, a:focus-visible { outline: 3px solid #7a9c24; outline-offs
   .header-cta { gap: 7px; font-size: 11px; }
   .header-cta span { width: 28px; height: 28px; }
   .hero { min-height: initial; grid-template-columns: 1fr .76fr; gap: 20px; padding-top: 72px; padding-bottom: 72px; }
-  .hero-art { width: 100%; }
+  .hero-photo { width: 100%; }
   .hero h1 { font-size: clamp(47px, 10vw, 74px); }
   .hero-description { font-size: 13px; }
   .hero-meta { gap: 12px; margin-top: 30px; font-size: 10px; }
-  .art-sun { width: 60px; height: 60px; }
-  .art-stamp { width: 84px; height: 84px; }
-  .art-stamp > span:first-child { font-size: 7px; }
-  .art-scribble { font-size: 28px; }
   .intro-band-inner { min-height: 105px; gap: 15px; }
   .intro-spark { font-size: 18px; }
   .content-section { padding-top: 82px; padding-bottom: 82px; }
@@ -215,7 +200,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #7a9c24; outline-offs
   .availability { margin-bottom: 26px; }
   .hero h1 { font-size: clamp(61px, 16vw, 78px); }
   .hero-role { font-size: 24px; }
-  .hero-art { width: min(82%, 330px); justify-self: center; }
+  .hero-photo { width: min(82%, 330px); justify-self: center; }
   .hero-bottom-note { bottom: 25px; }
   .hero-meta { gap: 17px; }
   .intro-band-inner { min-height: 120px; }
@@ -250,7 +235,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #7a9c24; outline-offs
 @media print {
   :root { background: #fff; color: #111; }
   body { min-width: 0; background: #fff; font-size: 10pt; }
-  .site-header, .hero-art, .hero-bottom-note, .hero-actions, .intro-band, .services-section, .project-art { display: none !important; }
+  .site-header, .hero-photo, .hero-bottom-note, .hero-actions, .intro-band, .services-section, .project-art { display: none !important; }
   .page-wrap { width: 100%; }
   .hero { min-height: 0; grid-template-columns: 1fr; padding: 0 0 24px; }
   .hero h1 { font-size: 38pt; }

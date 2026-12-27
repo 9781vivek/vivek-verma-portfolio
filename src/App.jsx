@@ -1,3 +1,4 @@
+import portrait from './vivek-profile.jpeg'
 import { resume } from './resume.js'
 
 function Arrow({ diagonal = false }) {
@@ -66,14 +67,8 @@ export default function App() {
             </div>
           </div>
 
-          <div className="hero-art" aria-label={`Colorful abstract portrait card for ${resume.name}`} role="img">
-            <div className="art-orbit orbit-one" />
-            <div className="art-orbit orbit-two" />
-            <div className="art-sun" />
-            <div className="art-scribble">✳</div>
-            <div className="art-stamp"><span>GOOD<br />WORK<br />AHEAD</span><span className="stamp-star">✳</span></div>
-            <div className="art-caption"><span>CREATIVE BY NATURE</span><span>✦</span></div>
-            <span className="art-initials">{initials || 'YN'}</span>
+          <div className="hero-photo">
+            <img src={portrait} alt={`Professional portrait of ${resume.name} with .NET and Blazor graphics`} />
           </div>
           <div className="hero-bottom-note"><span>SCROLL TO EXPLORE</span><span aria-hidden="true">↓</span></div>
         </section>
