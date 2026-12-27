@@ -34,6 +34,7 @@ export default function App() {
         </a>
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#about">About</a>
+          <a href="#services">Services</a>
           <a href="#experience">Experience</a>
           <a href="#expertise">Expertise</a>
           <a href="#contact">Contact</a>
@@ -52,7 +53,7 @@ export default function App() {
             <p className="hero-role">{resume.role}</p>
             <p className="hero-description">{resume.intro}</p>
             <div className="hero-actions">
-              <a className="button button-dark" href="#experience">Explore my work <Arrow /></a>
+              <a className="button button-dark" href="#services">See how I can help <Arrow /></a>
               <button className="button button-light" onClick={() => window.print()}>
                 Print / Save PDF <span aria-hidden="true">↓</span>
               </button>
@@ -103,9 +104,48 @@ export default function App() {
           </div>
         </section>
 
+        <section className="content-section services-section" id="services">
+          <div className="page-wrap">
+            <SectionHeading number="02" eyebrow="WHAT I CAN DO" title="From complex problems to working software." />
+            <p className="services-lead">From a useful new feature to an integrated business system, I help plan and build software around the way your business actually works.</p>
+            <div className="service-grid">
+              {resume.services.map((service, index) => (
+                <article className="service-card" key={service.title}>
+                  <div className="service-card-top">
+                    <span className="service-number">0{index + 1}</span>
+                    <span className="service-symbol" aria-hidden="true">{service.symbol}</span>
+                  </div>
+                  <h3>{service.title}</h3>
+                  <p>{service.description}</p>
+                  <ul className="service-deliverables">
+                    {service.deliverables.map((item) => <li key={item}>{item}</li>)}
+                  </ul>
+                </article>
+              ))}
+            </div>
+
+            <div className="process-panel">
+              <div className="process-copy">
+                <p className="eyebrow">MY APPROACH</p>
+                <h3>Clear steps.<br />Useful outcomes.</h3>
+                <p>Good software starts with understanding the problem—not just picking a technology.</p>
+                <a className="process-link" href={`mailto:${resume.email}`}>Have an idea? Let’s talk <Arrow diagonal /></a>
+              </div>
+              <ol className="process-steps">
+                {resume.processSteps.map((step, index) => (
+                  <li className="process-step" key={step.title}>
+                    <span className="process-step-number">0{index + 1}</span>
+                    <div><h4>{step.title}</h4><p>{step.description}</p></div>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </div>
+        </section>
+
         <section className="content-section experience-section" id="experience">
           <div className="page-wrap">
-            <SectionHeading number="02" eyebrow="THE JOURNEY SO FAR" title="Experience" />
+            <SectionHeading number="03" eyebrow="THE JOURNEY SO FAR" title="Experience" />
             <div className="timeline">
               {resume.experience.map((item, index) => (
                 <article className="timeline-item" key={`${item.company}-${item.period}`}>
@@ -130,7 +170,7 @@ export default function App() {
 
         <section className="content-section education-section">
           <div className="page-wrap">
-            <SectionHeading number="03" eyebrow="WHAT I’VE LEARNED" title="Education" />
+            <SectionHeading number="04" eyebrow="WHAT I’VE LEARNED" title="Education" />
             <div className="education-list">
               {resume.education.map((item) => (
                 <article className="education-item" key={`${item.institution}-${item.period}`}>
@@ -144,7 +184,7 @@ export default function App() {
         </section>
 
         <section className="content-section page-wrap" id="expertise">
-          <SectionHeading number="04" eyebrow="SELECTED HIGHLIGHTS" title="Expertise in practice." />
+          <SectionHeading number="05" eyebrow="SELECTED HIGHLIGHTS" title="Expertise in practice." />
           <div className="project-grid">
             {resume.projects.map((project, index) => (
               <article className={`project-card project-card-${index + 1}`} key={project.name}>

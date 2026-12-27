@@ -17,6 +17,50 @@ export const resume = {
     { label: 'Cloud & architecture', items: ['Azure', 'AWS', 'Azure Functions', 'SQL Server', 'REST', 'Minimal APIs', 'SOAP'] },
     { label: 'Strengths', items: ['Automation', 'Scalable APIs', 'Technical leadership', 'Performance optimization'] },
   ],
+  services: [
+    {
+      title: 'Business web applications',
+      symbol: '▦',
+      description: 'Build a new internal tool or extend an existing product with ASP.NET Core, MVC, and Blazor.',
+      deliverables: ['Workflow tools', 'Portals & dashboards', 'New product features'],
+    },
+    {
+      title: 'APIs & integrations',
+      symbol: '↔',
+      description: 'Design RESTful and Minimal APIs, work with SOAP services, and connect systems through secure integrations.',
+      deliverables: ['REST & Minimal APIs', 'SOAP services', 'System integrations'],
+    },
+    {
+      title: 'Cloud-ready backends',
+      symbol: '⌁',
+      description: 'Create reliable services with SQL Server and Azure Functions, deploy to Azure, and improve performance.',
+      deliverables: ['Backend services', 'Azure Functions', 'Performance tuning'],
+    },
+    {
+      title: 'Automation & modernization',
+      symbol: '✳',
+      description: 'Reduce repetitive work, connect existing systems, and turn complex business processes into practical software.',
+      deliverables: ['Process automation', 'Legacy integrations', 'Maintainable solutions'],
+    },
+  ],
+  processSteps: [
+    {
+      title: 'Understand',
+      description: 'Get clear on the people, business goals, workflows, and systems involved.',
+    },
+    {
+      title: 'Plan',
+      description: 'Agree on scope, integrations, and a practical way to deliver the solution.',
+    },
+    {
+      title: 'Build',
+      description: 'Develop the application or APIs with security, performance, and maintainability in mind.',
+    },
+    {
+      title: 'Deliver',
+      description: 'Deploy, review how it performs, and improve it with real feedback.',
+    },
+  ],
   experience: [
     {
       role: 'Senior .NET Developer',
