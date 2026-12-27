@@ -4,7 +4,7 @@ A responsive, static resume and portfolio built with React and Vite. It needs no
 
 ## Personalize it first
 
-Your profile content lives in [`src/resume.js`](./src/resume.js). Review it for accuracy and edit any details you want to change before publishing. You can add or remove experience, education, project, and skill entries by editing the arrays in that file. Update the page title and description in [`index.html`](./index.html) if you change the role or name.
+Your profile content lives in [`src/resume.js`](./src/resume.js). Review it for accuracy and edit any details you want to change before publishing. You can add or remove service offerings, delivery steps, experience, education, project, and skill entries by editing the arrays in that file. Update the page title and description in [`index.html`](./index.html) if you change the role or name.
 
 The **Print / Save PDF** button opens your browser's print dialog. Choose **Save as PDF** to make a printable copy.
 
