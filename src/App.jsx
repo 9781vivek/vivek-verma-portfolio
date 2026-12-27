@@ -1,4 +1,5 @@
 import portrait from './vivek-profile.jpeg'
+import wordmark from './vivek-wordmark.png'
 import { resume } from './resume.js'
 
 function Arrow({ diagonal = false }) {
@@ -18,20 +19,11 @@ function SectionHeading({ number, eyebrow, title }) {
 }
 
 export default function App() {
-  const initials = resume.name
-    .split(' ')
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((part) => part[0])
-    .join('')
-    .toUpperCase()
-
   return (
     <>
       <header className="site-header">
         <a className="wordmark" href="#home" aria-label={`${resume.name}, home`}>
-          <span className="wordmark-mark" aria-hidden="true">{initials || 'YN'}</span>
-          <span>{resume.name}</span>
+          <img className="wordmark-image" src={wordmark} alt="" />
         </a>
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#about">About</a>

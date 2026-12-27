@@ -25,8 +25,8 @@ button:focus-visible, a:focus-visible { outline: 3px solid #7a9c24; outline-offs
 
 .page-wrap { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
 .site-header { height: 82px; width: min(1320px, calc(100% - 64px)); margin: auto; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
-.wordmark { display: inline-flex; align-items: center; gap: 11px; font-family: var(--display); font-size: 15px; font-weight: 800; letter-spacing: -.04em; }
-.wordmark-mark { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; background: var(--lime); font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: -.06em; }
+.wordmark { display: inline-flex; flex: 0 0 auto; align-items: center; }
+.wordmark-image { display: block; width: 210px; height: auto; }
 .main-nav { display: flex; gap: 35px; margin-left: 60px; color: #575a53; font-size: 13px; }
 .main-nav a, .hero-meta a, .contact-footer a { transition: color .2s ease; }
 .main-nav a:hover, .hero-meta a:hover, .contact-footer a:hover { color: #718e1f; }
@@ -165,6 +165,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #7a9c24; outline-offs
 @media (max-width: 760px) {
   .page-wrap, .site-header { width: min(100% - 40px, 580px); }
   .site-header { height: 70px; }
+  .wordmark-image { width: 185px; }
   .main-nav { gap: 15px; margin-left: auto; margin-right: 20px; font-size: 11px; }
   .main-nav a:nth-child(3), .main-nav a:nth-child(4) { display: none; }
   .header-cta { gap: 7px; font-size: 11px; }
@@ -192,6 +193,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #7a9c24; outline-offs
 
 @media (max-width: 520px) {
   .page-wrap, .site-header { width: calc(100% - 36px); }
+  .wordmark-image { width: 165px; }
   .main-nav { gap: 12px; margin-right: 0; }
   .main-nav a:nth-child(2) { display: none; }
   .header-cta { display: none; }
