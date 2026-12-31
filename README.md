@@ -1,18 +1,15 @@
 # Vivek Verma — Senior .NET Developer Portfolio
 
-A responsive, elegant portfolio and interactive resume built with React and Vite. Designed to showcase enterprise software architecture, scalable backends, full-stack capabilities, and cloud expertise.
+A responsive, elegant portfolio and interactive resume built with React and Vite. Designed to showcase enterprise software architecture, robust backend systems, and cloud-native solutions.
 
-## Highlights & Features
+## Professional Highlights
 
-- **Modern Tech Stack:** Built with React 19, Vite, and custom CSS styling.
-- **Enterprise Experience:** Showcases senior-level contributions across Americana Restaurants, TeQ Mavens, LnP Infotech, and more.
-- **Comprehensive Sections:** Professional summary, core technical skills, services offered, career journey timeline, education, and highlighted projects (Mortgage Platform, Marine Operations Platform).
-- **Print & PDF Support:** Includes built-in styling and print action to save a clean PDF resume.
-- **Privacy-First:** Safe for public repositories (does not expose sensitive credentials, keys, or private backend logic).
+- **Americana Restaurants:** Building and maintaining backend services for multi-country platforms. Developed menu template versioning, real-time feature flag systems with Redis publishing, menu reconciliation workflows, and RBAC with audit logging.
+- **TeQ Mavens:** Delivered complex web applications for maritime operations (Centerline Marine Platform) featuring automated service request workflows, availability-based rostering, and aviation weather analysis microservices.
+- **LnP Infotech:** Rebuilt enterprise mortgage platforms supporting tens of thousands of brokers. Integrated multiple CRMs (Salesforce, SalesTrekker), OCR document scanning, Australia Post, credit bureaus (Equifax, Experian), and elliptic curve cryptography.
+- **Technical Expertise:** .NET 10 / ASP.NET Core, C#, Microservices, SQL Server, PostgreSQL, ClickHouse, Azure (Functions, Key Vault, Cosmos DB), AWS, Redis, Docker, Angular, and React.
 
-## Local Development
-
-Requires Node.js.
+## Getting Started Locally
 
 ```sh
 # Install dependencies
@@ -21,19 +18,6 @@ npm install
 # Start local development server
 npm run dev
 ```
-
-Build for production:
-
-```sh
-npm run build
-npm run preview
-```
-
-## Customization
-
-- **Profile & Experience:** Edit [src/resume.js](src/resume.js) to update your roles, skills, projects, and contact info.
-- **Assets:** Replace [src/vivek-profile.jpeg](src/vivek-profile.jpeg) for your photo and [src/vivek-wordmark.png](src/vivek-wordmark.png) for your logo.
-- **Metadata:** Update page titles and meta descriptions in [index.html](index.html).
 
 ---
 
