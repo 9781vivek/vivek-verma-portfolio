@@ -132,7 +132,7 @@ export default function App() {
 
         <section className="content-section experience-section" id="experience">
           <div className="page-wrap">
-            <SectionHeading number="03" eyebrow="THE JOURNEY SO FAR" title="Experience" />
+            <SectionHeading number="03" eyebrow="THE JOURNEY SO FAR" title="Professional Experience" />
             <div className="timeline">
               {resume.experience.map((item, index) => (
                 <article className="timeline-item" key={`${item.company}-${item.period}`}>
