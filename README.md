@@ -1,44 +1,24 @@
-# Resume portfolio
+# Vivek Verma — Senior .NET Developer Portfolio
 
-A responsive, static resume and portfolio built with React and Vite. It needs no database, API keys, or paid hosting and can be deployed to GitHub Pages.
+A responsive, elegant portfolio and interactive resume built with React and Vite. Designed to showcase enterprise software architecture, robust backend systems, and cloud-native solutions.
 
-## Personalize it first
+## Professional Highlights
 
-Your profile content lives in [`src/resume.js`](./src/resume.js). Review it for accuracy and edit any details you want to change before publishing. You can add or remove service offerings, delivery steps, experience, education, project, and skill entries by editing the arrays in that file. Replace [`src/vivek-profile.jpeg`](./src/vivek-profile.jpeg) to change the hero portrait, or [`src/vivek-wordmark.png`](./src/vivek-wordmark.png) to change the header logo. Update the page title and description in [`index.html`](./index.html) if you change the role or name.
+- **Americana Restaurants:** Building and maintaining backend services for multi-country platforms. Developed menu template versioning, real-time feature flag systems with Redis publishing, menu reconciliation workflows, and RBAC with audit logging.
+- **TeQ Mavens:** Delivered complex web applications for maritime operations (Centerline Marine Platform) featuring automated service request workflows, availability-based rostering, and aviation weather analysis microservices.
+- **LnP Infotech:** Rebuilt enterprise mortgage platforms supporting tens of thousands of brokers. Integrated multiple CRMs (Salesforce, SalesTrekker), OCR document scanning, Australia Post, credit bureaus (Equifax, Experian), and elliptic curve cryptography.
+- **Technical Expertise:** .NET 10 / ASP.NET Core, C#, Microservices, SQL Server, PostgreSQL, ClickHouse, Azure (Functions, Key Vault, Cosmos DB), AWS, Redis, Docker, Angular, and React.
 
-The **Print / Save PDF** button opens your browser's print dialog. Choose **Save as PDF** to make a printable copy.
-
-## Run locally
-
-Requires Node.js 20.19+ or 22.12+.
+## Getting Started Locally
 
 ```sh
-npm ci
+# Install dependencies
+npm install
+
+# Start local development server
 npm run dev
 ```
 
-Create and preview a production build:
+---
 
-```sh
-npm run build
-npm run preview
-```
-
-## Free hosting with GitHub Pages
-
-1. Create a **public** repository on GitHub.
-2. From this project folder, connect it to your repository and push the `main` branch:
-
-   ```sh
-   git add .
-   git commit -m "Add resume portfolio"
-   git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-   git push -u origin main
-   ```
-
-3. In the GitHub repository, open **Settings → Pages** and set the build and deployment source to **GitHub Actions**.
-4. Open **Actions** and wait for **Deploy resume site** to finish. The live URL will appear under **Settings → Pages** and look like `https://your-account.github.io/your-repository/`.
-
-The site publishes your profile details, including the contact information in `src/resume.js`. Review that information before pushing the repository.
-
-The workflow is in [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml). The Vite build uses relative asset paths so it works from a GitHub Pages project URL.
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
