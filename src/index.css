@@ -193,10 +193,19 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outlin
 .project-art { height: 280px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
 .project-card-1 .project-art { background: #f0f4e1; }
 .project-card-2 .project-art { background: #e1f0f4; }
-.project-art-symbol { font-size: 80px; z-index: 1; }
-.project-info { padding: 30px; }
-.project-info h3 { font-size: 26px; font-weight: 600; margin: 10px 0; }
-.project-description { font-size: 14px; line-height: 1.6; color: #666; margin-bottom: 20px; }
+.project-art::before, .project-art::after { position: absolute; width: 240px; height: 240px; border: 1px solid rgba(32, 35, 31, 0.25); border-radius: 50%; content: ''; }
+.project-art::before { transform: translate(-55px, 30px); }
+.project-art::after { transform: translate(65px, -40px); }
+.project-art-index { position: absolute; top: 22px; left: 26px; font-family: var(--mono); font-size: 11px; }
+.project-art-symbol { font-size: 80px; z-index: 1; color: var(--ink); }
+.project-card-1 .project-art-symbol { color: #3f5a14; }
+.project-card-2 .project-art-symbol { color: #24586b; }
+.project-art-caption { position: absolute; right: 24px; bottom: 20px; font-family: var(--mono); font-size: 10px; letter-spacing: 0.13em; text-transform: uppercase; }
+.project-info { padding: 28px 30px 0; }
+.project-info .eyebrow { margin-bottom: 8px; }
+.project-info h3 { font-size: 26px; font-weight: 600; margin: 0; }
+.project-description { font-size: 14px; line-height: 1.6; color: #666; margin: 16px 0 18px; padding: 0 30px; }
+.project-card .tag-list { padding: 0 30px 30px; }
 
 .contact-section { background: #1a1d18; color: white; padding: 140px 0 60px; }
 .contact-section h2 { font-family: var(--display); font-size: clamp(60px, 10vw, 120px); font-weight: 700; line-height: 0.9; margin: 40px 0; letter-spacing: -0.05em; }
