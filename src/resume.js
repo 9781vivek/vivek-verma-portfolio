@@ -83,6 +83,7 @@ export const resume = {
       role: 'Senior Software Engineer',
       company: 'TeQ Mavens',
       period: 'Feb 2025 — Feb 2026',
+      location: 'Panchkula, India',
       description: 'Developed business applications for marine services and aviation weather analysis.',
       highlights: [
         'Centerline: Built a Marine Services Operations Platform (.NET 8, Angular) managing docked ships and multi-year jobs.',
